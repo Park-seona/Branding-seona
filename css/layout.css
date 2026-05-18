@@ -453,17 +453,49 @@ ul.nav {
 .logo-box-wrap {
     margin-top: 100px;
     display: flex;
+    justify-content: center;
+    align-items: center;
     gap: 2rem;
-    /* display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); */
 }
 
 .logo-box {
-    width: 100%;
-    aspect-ratio: 1 / 1; /* 정사각형 유지 */
-    max-width: 300px; /* PC 최대 */
-    margin: 0 auto;
+    width: 300px; 
+    aspect-ratio: 1 / 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     background-color: #fff;
+}
+
+.logo-box img {
+  width: 220px;
+  height: 220px;
+}
+
+.mobile-arrow-box {
+  display: none;
+}
+
+.text-box-wrap {
+  margin-top: 60px;
+  display: flex;
+  justify-content: space-between;
+  gap: 5rem;
+  color: #27262F;
+}
+
+.text-box{
+  display: inline-block;
+}
+
+.title{
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.desc{
+    line-height: 1.6;
+    word-break:keep-all;
 }
 
 
