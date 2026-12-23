@@ -1,7 +1,7 @@
 /* ===== (PC -> Tablet까지) 768px 이후 ~ ===== */
 @media screen and (min-width: 768px) {
   .mobile_menu_toggle {
-       display: none;
+    display: none;
   }
   
   #mobile-nav,
@@ -150,8 +150,12 @@
     align-items: center;
   }
 
-  .concept-box-title {
-    font-size: calc(var(--default-FZ)*2);
+  .concept-box-wrap:nth-child(2) .concept-box {
+    max-width: 480px;
+  }
+
+  .concept-title {
+    font-size: calc(var(--default-FZ)*1.5);
   }
 
   .concept-box-title {
@@ -255,6 +259,7 @@
   .intro-wrap span {
     font-weight: 500;
   }
+
 
   .brand-card-wrap {
     display: flex;

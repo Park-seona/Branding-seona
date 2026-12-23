@@ -309,7 +309,7 @@ ul.nav {
   max-width: 900px;
   /* font-size: 16px; */
   font-size: var(--default-FZ);
-  line-height: calc(var(--default-LH)*0.75);
+  line-height: calc(var(--default-LH) * 0.938);
   color: #333;
 }
 
@@ -348,7 +348,7 @@ ul.nav {
     position: absolute;
     left: 24px;
     bottom: 24px;
-    font-weight: 300;
+    font-weight: 400;
     padding-right: 24px;
 }
 
@@ -374,7 +374,12 @@ ul.nav {
 }
 
 .brand-card p > strong {
-    font-weight: 400;
+    font-weight: 500;
+}
+
+.brand-arrow-icon img {
+  width: 8px;
+  height: 8px;
 }
 
 
@@ -401,6 +406,7 @@ ul.nav {
     background-color: #FBFAFF;
     border-radius: 12px;
     font-size: calc(var(--default-FZ)*2.125);
+    font-weight: 500;
     line-height: var(--default-LH);
     margin-top: 95px;
     
@@ -413,6 +419,7 @@ ul.nav {
     font-weight: 600;
     color: #5642F1;
 }
+
 
 .concept-box-wrap {
     display: flex;
@@ -465,6 +472,7 @@ ul.nav {
     justify-content: center;
     align-items: center;
     background-color: #fff;
+    border-radius: 40px;
 }
 
 .logo-box img {
